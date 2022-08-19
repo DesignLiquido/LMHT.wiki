@@ -1,0 +1,5 @@
+O nome LHMT é a abreviação para "Linguagem de Marcação Hiper Texto", que é uma linguagem de marcação como HTML, só que com todos os termos em português. A ideia desse projeto é possibilitar alguém que apenas saiba português a montar uma página de internet, sem precisar ter que aprender inglês primeiro.
+
+Este repositório apenas define a linguagem e os artefatos de transformação de arquivos LMHT para HTML. Aqui não se implementa nada em especial que não exista em outras linguagens. A ideia é justamente prover um suporte universal de LMHT para qualquer outra linguagem que suporte XML e transformação XSLT.
+
+HTML nada mais é que um subgrupo de XML, e LMHT também é outro subgrupo de XML. Uma transformação XSLT nada mais é do que a transformação de uma estrutura XML em outra. Portanto, os arquivos XSLT fornecidos aqui transformam qualquer arquivo LMHT em um arquivo HTML equivalente. 
