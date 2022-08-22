@@ -11,3 +11,11 @@ Geralmente é utilizada com o propósito de separação de conteúdos da página
 `<p>Banana é uma fruta com a cor amarela. É encontrada em Fazendas, Horti-Frutti e Supermercados</p>`
 
 `</aparte>`
+
+# **Atributos:**
+
+Suporta todos os atributos do HTML
+
+# **Tradução (HTML)**
+
+`<aparte>` é traduzido em HTML como`<aside>`
