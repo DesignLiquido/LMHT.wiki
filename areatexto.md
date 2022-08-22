@@ -10,7 +10,7 @@
 
 `<\areatexto>`
 
-# **Atributos: **
+# **Atributos:**
 
 * autofoco
 * colunas
