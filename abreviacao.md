@@ -5,4 +5,11 @@ Essa tag é utilizada como forma de abreviar uma parte específica do texto (ou 
 
 # **Exemplo:**
 
-`<titulo1>A Linguagem de marcação Hiper-Texto <abreviacao>LMHt</abreviacao> foi criada por Leonel....</span>`
+`<titulo1> A Linguagem de marcação Hiper-Texto <abreviacao>LMHt</abreviacao> foi criada por Leonel.... </titulo1>`
+
+# **Atributos: **
+
+suporta todos atributos globais de LMHT.
+
+# **Tradução para HTML:**
+`<abreviacao>` é traduzida como `<abbr>`
