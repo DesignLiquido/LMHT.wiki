@@ -7,7 +7,7 @@ Essa tag é utilizada como forma de abreviar uma parte específica do texto (ou 
 
 `<titulo1> A Linguagem de marcação Hiper-Texto <abreviacao>LMHt</abreviacao> foi criada por Leonel.... </titulo1>`
 
-# **Atributos: **
+# **Atributos:**
 
 suporta todos atributos globais de LMHT.
 
