@@ -12,7 +12,12 @@ A estrutura `<artigo>` não é renderizada como algo especial em um navegador. N
 
 # Exemplo
 
-`<artigo>Este é um artigo dentro de uma página HTML.</artigo>`
+```
+<artigo>
+    <titulo2>Meu exemplo de artigo</titulo2>
+    <p>Este é um artigo dentro de uma página HTML.</p>
+</artigo>
+```
 
 # Atributos
 
