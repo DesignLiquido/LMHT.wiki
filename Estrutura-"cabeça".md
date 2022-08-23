@@ -14,6 +14,11 @@ As seguintes estruturas podem ir dentro da estrutura `<cabeça>`:
 * `<script>`
 * `<sem-script>`
 
+# Formas aceitas
+
+- `<cabeça>`
+- `<cabeca>`
+
 # Atributos
 
 `<cabeça>` suporta todos os atributos globais de LMHT. 
