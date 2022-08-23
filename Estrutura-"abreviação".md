@@ -17,4 +17,4 @@ Essa estrutura é utilizada como forma de abreviar uma parte específica do text
 
 # Tradução para HTML
 
-`<abreviação>` é traduzida como `<abbr>`.
+`<abreviação>` é traduzida como [`<abbr>`](https://dev.w3.org/html5/spec-LC/text-level-semantics.html#the-abbr-element).
