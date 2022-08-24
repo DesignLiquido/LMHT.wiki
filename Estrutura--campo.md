@@ -2,7 +2,7 @@ A estrutura <campo> renderiza na página um campo de texto, seja textos ou carac
 
 Ela é a mais essencial quando se trata de um formulário, pois é através dela que os valores são inseridos pelo usuário e armazenados no sistema. Além disso, é adaptável a vários tipos de sites.
 
-# **Exemplos: **
+# **Exemplos:**
 
 ```
 <título1> Insira uma data: </título1>
