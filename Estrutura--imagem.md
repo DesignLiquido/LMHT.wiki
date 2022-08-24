@@ -10,3 +10,8 @@ A estrutura `<imagem>` renderiza um arquivo do formato imagem dentro do document
 
 * altura;
 * largura;
+* fonte;
+
+# **Tradução para HTML:**
+
+`<imagem>` é traduzida como `<image>`
