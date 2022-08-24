@@ -12,5 +12,5 @@ Os atributos abaixo listados podem ser usados com qualquer estrutura de corpo de
 * `índice-tab` (ou `indice-tab`): especifica o número do elemento na ordem de tabulação. Em outras palavras, ao usar <kbd>Tab</kbd>, ou <kbd>Shift</kbd> + <kbd>Tab</kbd>, o usuário da página pode ir de um campo para o outro sem o uso de _mouse_. Essa ordem de elementos é definida por este atributo.
 * `título` (ou `título`): especifica um título para o elemento.
 * `traduzir`: especifica se conteúdo do elemento pode ser traduzido ou não para outros idiomas, através de recursos de tradução implementados no navegador.
-* `verificar-grafia`: especifica se conteúdo do elemento deve ter sua grafia verificada pelo navegador ou não.
-*`sublinhado`: Renderiza um texto já estilizado diferentemente em relação a um texto normal ou sublinhado dentro do documento LMHT
+* `verificar-grafia`: especifica se conteúdo do elemento deve ter sua grafia verificada pelo navegador ou não. 
+* `sublinhado`: Renderiza um texto já estilizado diferentemente em relação a um texto normal ou sublinhado dentro do documento LMHT
