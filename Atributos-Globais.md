@@ -13,3 +13,4 @@ Os atributos abaixo listados podem ser usados com qualquer estrutura de corpo de
 * `título` (ou `título`): especifica um título para o elemento.
 * `traduzir`: especifica se conteúdo do elemento pode ser traduzido ou não para outros idiomas, através de recursos de tradução implementados no navegador.
 * `verificar-grafia`: especifica se conteúdo do elemento deve ter sua grafia verificada pelo navegador ou não.
+*`sublinhado`: Renderiza um texto já estilizado diferentemente em relação a um texto normal ou sublinhado dentro do documento LMHT
