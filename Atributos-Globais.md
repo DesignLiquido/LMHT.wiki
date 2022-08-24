@@ -15,3 +15,4 @@ Os atributos abaixo listados podem ser usados com qualquer estrutura de corpo de
 * `verificar-grafia`: especifica se conteúdo do elemento deve ter sua grafia verificada pelo navegador ou não. 
 * `sublinhado`: Renderiza um texto já estilizado diferentemente em relação a um texto normal ou sublinhado dentro do documento LMHT.
 * `riscado`: Renderizada um texto traçado, tornando evidente que o conteúdo includo dentro deste atributo não está correto, acurado ou relevante.
+* `marca`: Renderiza um texto realçado ou estilizado na forma de marcado com um marcador de texto padrão
