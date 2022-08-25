@@ -8,9 +8,9 @@ A estrutura `<imagem>` renderiza um arquivo de imagem dentro do documento LMHT.
 
 # Atributos
 
-* altura;
-* largura;
-* origem;
+* `altura`: especifica a altura de uma imagem.
+* `largura`: especifica a largura de uma imagem.
+* `origem`: especifica o caminho para a imagem.
 
 # Tradução para HTML
 
