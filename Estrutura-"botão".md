@@ -14,17 +14,17 @@ Usos potenciais são:
 
 # Atributos
 
-* autofoco;
-* desabilitado;
-* formulário;
-* ação-formulário;
-* tipo-encaminhamento-formulário;
-* método-formulário;
-* não-validar-formulário;
-* alvo-formulário;
-* nome;
-* tipo;
-* valor;
+* `ação-formulário`: especifica para onde enviar os dados do formulário quando o formulário é enviado. Apenas para `tipo="submit"`.
+* `alvo-formulário`: especifica onde exibir a resposta após enviar o formulário. Apenas para `tipo="submit"`.
+* `autofoco`: especifica que um botão deve obter foco automaticamente quando a página for carregada.
+* `codificação-formulário` (ou `codificacao-formulario`): Especifica como os dados de formulário devem ser codificados antes de enviá-los para um servidor. Apenas para `tipo="submit"`.
+* `desabilitado`: especifica que um botão deve ser desabilitado.
+* `formulário` (ou `formulario`): especifica a qual formulário o botão pertence.
+* `método-formulário` (ou `metodo-formulario`): especifica como enviar os dados do formulário (qual método HTTP usar). Apenas para `tipo="submit"`.
+* `não-validar-formulário` (ou `nao-validar-formulario`): especifica que os dados do formulário não devem ser validados no envio. Apenas para `tipo="submit"`.
+* `nome`: especifica um nome para o botão.
+* `tipo`: especifica o tipo de botão.
+* `valor`: Especifica um valor inicial para o botão.
 
 # Tradução para HTML
 
