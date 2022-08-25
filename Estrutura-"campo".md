@@ -11,19 +11,20 @@ Ela é a mais essencial quando se trata de um formulário, pois é através dela
 
 # Atributos
 
-* autocompletar;
-* autofoco;
-* selecionado;
-* nome-diretório;
-* formulário;
-* altura;
-* nome;
-* obrigatório;
-* tamanho; 
+* `aceita`: especifica um filtro para quais tipos de arquivo o usuário pode escolher na caixa de diálogo de entrada de arquivo (somente para `tipo="file"`).
+* `altura`: especifica a altura de um elemento `<campo>` (somente para `tipo="image"`).
+* `autocompletar`: especifica se um elemento `<campo>` deve ter o preenchimento automático habilitado.
+* `autofoco`: especifica que um elemento `<campo>` deve obter foco automaticamente quando a página for carregada.
+* `direção-texto` (ou `direcao-texto`): especifica que a direção do texto será enviada.
 * fonte;
-* tipo; 
-* valor;
-* largura;
+* `formulário` (ou `formulario`): especifica o formulário ao qual o elemento `<campo>` pertence.
+* `largura`: especifica a largura de um elemento `<campo>` (somente para `tipo="image"`).
+* `nome`: especifica o nome de um elemento `<campo>`.
+* `obrigatório` (ou `obrigatorio`): especifica que o campo com o stributo deve ser preenchido antes de enviar o formulário.
+* `selecionado`: especifica que um elemento `<campo>` deve ser pré-selecionado quando a página for carregada (para `tipo="checkbox"` ou `tipo="radio"`).
+* `tamanho`: especifica a largura, em caracteres, de um elemento `<campo>`.
+* `tipo`: especifica o elemento tipo `<campo>` a ser exibido (ver todos os tipos mais abaixo).
+* `valor`: especifica o valor de um elemento `<campo>`.
 
 # Tipos
 
