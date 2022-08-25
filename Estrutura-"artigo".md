@@ -21,7 +21,7 @@ A estrutura `<artigo>` não é renderizada como algo especial em um navegador. N
 
 # Atributos
 
-Suporta todos os atributos globais de HTML.
+Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) de LMHT.
 
 # Tradução para HTML
 
