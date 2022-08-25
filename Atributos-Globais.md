@@ -17,3 +17,4 @@ Os atributos abaixo listados podem ser usados com qualquer estrutura de corpo de
 * `sublinhado`: Renderiza um texto já estilizado diferentemente em relação a um texto normal ou sublinhado dentro do documento LMHT.
 * `riscado`: Renderizada um texto traçado, tornando evidente que o conteúdo includo dentro deste atributo não está correto, acurado ou relevante.
 * `marca`: Renderiza um texto realçado ou estilizado na forma de marcado com um marcador de texto padrão
+* `objeto`: Funciona como forma de atalho para um conteúdo externo. Só se aplica a conteúdos dentro do diretório do documento LMHT.
