@@ -13,7 +13,7 @@ Essa estrutura é utilizada como forma de abreviar uma parte específica do text
 
 # Atributos
 
-`<abreviação>` suporta todos os [atributos globais] de LMHT.
+`<abreviação>` suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) de LMHT.
 
 # Tradução para HTML
 
