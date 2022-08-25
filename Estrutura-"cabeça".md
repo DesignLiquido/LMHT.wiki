@@ -21,7 +21,7 @@ As seguintes estruturas podem ir dentro da estrutura `<cabeça>`:
 
 # Atributos
 
-`<cabeça>` suporta todos os atributos globais de LMHT. 
+`<cabeça>` suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) de LMHT. 
 
 # Tradução para HTML
 
