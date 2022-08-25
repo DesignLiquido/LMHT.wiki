@@ -11,7 +11,7 @@ A estrutura `<aparte>` é utilizada com o propósito de separação de conteúdo
 
 # Atributos
 
-Suporta todos os atributos do HTML
+Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) do HTML.
 
 # Tradução (HTML)
 
