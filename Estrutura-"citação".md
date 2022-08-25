@@ -1,18 +1,21 @@
-A estrutura `<citação>` renderiza um campo contendo um texto em forma de citação obtido através de fontes externas. Funciona 
+A estrutura `<citação>` (ou `<citacao>`) renderiza um campo contendo um texto em forma de citação obtido através de fontes externas.  
 
-Usos Potenciais são:
+Usos potenciais são:
+
 * Textos acadêmicos;
-* Textos Jornalísticos;
-* Enciclopédias em formato de Site;
+* Textos jornalísticos;
+* Enciclopédias em formato de site;
 
-# Exemplos:
+# Exemplos
 
 ``
-<citação cite="https://linkcitação.com.br"> Só sei que nada sei - Sócrates</citação>
+<citação citar="https://linkcitação.com.br"> Só sei que nada sei - Sócrates</citação>
 ``
 
-# Atributos: 
-* cite
+# Atributos
 
-# Tradução para HTML;
+* `citar`: especifica a origem da citação.
+
+# Tradução para HTML
+
 `<citação>` é traduzida como `<blockquote>`
