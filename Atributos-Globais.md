@@ -5,6 +5,7 @@ Os atributos abaixo listados podem ser usados com qualquer estrutura de corpo de
 * `classe`: especifica a classe de um elemento. Vários elementos podem ser agrupados numa mesma classe.
 * `conteúdo-editável` (ou `conteúdo-editavel`, `conteudo-editável`, ou ainda `conteudo-editavel`): especifica se o conteúdo dentro do elemento é editável ou não.
 * `direção-texto` (ou `direcão-texto`, `direçao-texto`, ou ainda `direcao-texto`): especifica a direção do texto para todo o conteúdo dentro de um elemento.
+* `abreviação`:  é utilizada como forma de abreviar uma parte específica do texto (ou criar um acrônimo), seja dentro de uma outra estrutura ou não. 
 * `escondido`: se definido, esconde o elemento.
 * `parágrafo`: renderiza um texto na página no formato parágrafo.
 * `estilo`: especifica um estilo CSS especificamente para o elemento e seu conteúdo.
