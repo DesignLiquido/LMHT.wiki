@@ -1,4 +1,5 @@
 Esta estrutura renderiza um texto para as seguintes estruturas:
+
 * `<campo tipo="button" />`
 * `<campo tipo="checkbox" />`
 * `<campo tipo="color" />`
@@ -24,29 +25,26 @@ Esta estrutura renderiza um texto para as seguintes estruturas:
 * `<medidor>`
 * `<progresso>`
 * `<seleção>`
-* `<áreatexto>`
+* `<área-texto>`
 
-# **Exemplo**
+# Exemplo
 
-```
+```xml
 <formulário>
-<entrada tipo="radio" id="entrada1">
-<etiqueta for="entrada1"> Entrada 1 </etiqueta>
-</entrada>
-<entrada tipo="radio" id="entrada1">
-<etiqueta for="entrada1"> Entrada 1 </etiqueta>
-</entrada> 
-<entrada tipo="texto" id="entrada2">
-<etiqueta for="entrada2"> Entrada 2 </etiqueta>
-</entrada>
+    <etiqueta para="entrada1">Entrada 1</etiqueta>
+    <campo tipo="radio" id="entrada1" />
+    <etiqueta para="entrada2">Entrada 2</etiqueta>
+    <campo tipo="radio" id="entrada2" />
+    <etiqueta para="entrada3">Entrada 3</etiqueta>
+    <campo tipo="texto" id="entrada3" />
 </formulário>
 ```
 
-# **Atributos**
+# Atributos
 
-* `for`: especifica o id no qual a estrutura `<etiqueta>` deverá ser vinculada.
-* `formulário`: especifica em qual formulário a estrutura `<etiqueta>` pertence.
+* `para`: especifica o id do campo ao qual a estrutura `<etiqueta>` deverá ser vinculada.
+* `formulário` (ou `formulario`): especifica a qual formulário a estrutura `<etiqueta>` pertence.
 
-# **Tradução para HTML**
+# Tradução para HTML
 
-`<etiqueta>` é traduzida como `<label>`
+`<etiqueta>` é traduzida como [`<label>`](https://dev.w3.org/html5/spec-LC/forms.html#the-label-element).
