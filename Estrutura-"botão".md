@@ -6,6 +6,11 @@ Usos potenciais são:
 * Ligações para outras páginas;
 * Lógicas especiais dentro de uma página.
 
+# Formas aceitas
+
+* `<botão>`
+* `<botao>`
+
 # Exemplo
 
 ```xml
