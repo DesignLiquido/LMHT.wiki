@@ -11,7 +11,7 @@ A estrutura `<área>` (ou `<area>`) define uma área dentro de uma imagem no qua
 <imagem fonte="quadrado.png">
 <mapa nome="imagem-1">
     <area forma="retangulo" coordenadas="12,12,123,123" texto="retangulo.htm">
-<\mapa>
+</mapa>
 ```
 
 # Atributos
