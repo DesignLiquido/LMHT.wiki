@@ -5,6 +5,11 @@ Usos potenciais são:
 * Programas de web-rádio;
 * Sites de conteúdo educativo.
 
+# Formas aceitas
+
+* `<áudio>`
+* `<audio>`
+
 # Exemplo
 
 ```xml
