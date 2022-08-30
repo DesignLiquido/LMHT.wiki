@@ -1,23 +1,28 @@
-Implementa um arquivo de formato áudio dentro do documento LMHT. Pode usar opções variadas de extensões de arquivos de áudio (MP3, OGG, WAV, ...). 
+Implementa um controle de áudio tendo como base um arquivo de formato áudio dentro do documento LMHT. Pode usar opções variadas de extensões de arquivos de áudio, como MP3, OGG, WAV, etc. 
 
-Usos Potenciais são:
-* Programas de Web-rádio;
-* Sites de conteúdo educativo;
+Usos potenciais são:
 
-# **Exemplo**
-````
+* Programas de web-rádio;
+* Sites de conteúdo educativo.
+
+# Exemplo
+
+```xml
 <áudio controles>
-<fonte src="audio.ogg" tipo="audio/ogg">
-<fonte src="music.mp3" tipo="audio/mp3">
+    <fonte src="audio.ogg" tipo="audio/ogg">
+    <fonte src="music.mp3" tipo="audio/mp3">
 </áudio>
-````
-# **Atributos**
-* autoreproduzir: Especifica que será reproduzido o áudio assim que a página carregar.
-* controles: Especifica as opções de controle de áudio (pausa, reproduzir, volume, ...) assim que o arquivo carregar.
-* loop: Especifica que toda vez que a duração do áudio estiver ao fim, voltará ao começo. 
-* mutado: Especifica que o volume do arquivo de áudio especificado estará mutado.
-* precarregar: Especifica se, e caso sim, como o desenvolvedor fará o carregamento do arquivo quando a página iniciar.
-* src: Especifica o diretório ou fonte do documento de áudio.
+```
 
-# **Tradução para HTML**
-`<áudio>` é traduzido para HTML como `<audio>`
+# Atributos
+
+* `controles`: especifica as opções de controle de áudio (pausa, reproduzir, volume, etc) assim que o arquivo carregar.
+* `início-automático` (ou `inicio-automatico`): especifica que será reproduzido o áudio assim que a página carregar.
+* `mudo`: especifica que o volume do arquivo de áudio especificado estará mudo.
+* `repetir`: especifica que toda vez que a duração do áudio estiver ao fim, voltará ao começo. 
+* `pré-carregar` (ou `pre-carregar`): especifica se, e caso sim, como o navegador fará o carregamento do arquivo quando a página iniciar.
+* `origem`: especifica o diretório ou caminho de origem do documento de áudio.
+
+# Tradução para HTML
+
+`<áudio>` é traduzido para HTML como [`<audio>`](https://dev.w3.org/html5/spec-LC/the-iframe-element.html#the-audio-element). 
