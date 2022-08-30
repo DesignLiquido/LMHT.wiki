@@ -13,6 +13,6 @@ A estrutura `<aparte>` é utilizada com o propósito de separação de conteúdo
 
 Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) do HTML.
 
-# Tradução (HTML)
+# Tradução para HTML
 
-`<aparte>` é traduzido em HTML como `<aside>`.
+`<aparte>` é traduzido em HTML como [`<aside>`](https://dev.w3.org/html5/spec-LC/sections.html#the-aside-element).
