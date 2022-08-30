@@ -2,7 +2,7 @@ A estrutura `<aparte>` é utilizada com o propósito de separação de conteúdo
 
 # Exemplo
 
-```
+```xml
 <p>Meu nome é João. Tenho 34 anos, moro em Curitiba e gosto muito de bananas.</p>
 <aparte>
     <p>Banana é uma fruta com a cor amarela, originária da Indonésia. É encontrada em fazendas, hortifruti e supermercados.</p>
