@@ -25,4 +25,4 @@ Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/
 
 # Tradução para HTML
 
-`<artigo>` é traduzida como `<article>`.
+`<artigo>` é traduzida como [`<article>`](https://dev.w3.org/html5/spec-LC/sections.html#the-article-element).
