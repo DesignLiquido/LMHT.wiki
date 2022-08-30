@@ -12,7 +12,7 @@ A estrutura `<artigo>` não é renderizada como algo especial em um navegador. N
 
 # Exemplo
 
-```
+```xml
 <artigo>
     <titulo2>Meu exemplo de artigo</titulo2>
     <p>Este é um artigo dentro de uma página HTML.</p>
