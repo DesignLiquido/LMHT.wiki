@@ -21,7 +21,7 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliqu
 
 # Atributos
 
-Todas as estruturas 
+Todas as estruturas citadas acima possuem suporte aos atributos padrão do LMHT
 # Tradução para HTML
 
 `<texto1>` , `<texto2>`, `<texto3>`, `<texto4>`, `<texto5>` e `<texto6>` é traduzido em HTML para ``<h1>, <h2>, <h3>, <h4>, <h5>, <h6>``
