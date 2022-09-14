@@ -3,20 +3,20 @@ Conforme a ordem crescente, o valor do tamanho padrão da estrutura renderizado 
 
 É utilizado para enfatizar um texto de acordo com o seu conteúdo, utilizando o tamanho como indicativo de relevância.
 # Ordem padrão
-* `<texto1>` : Maior tamanho
-* `<texto2>` 
-* `<texto3>` : Tamanho médio
-* `<texto4>`
-* `<texto5>`
-* `<texto6>` : Menor tamanho
+* `<título1>` : Maior tamanho
+* `<título2>` 
+* `<título3>` : Tamanho médio
+* `<título4>`
+* `<título5>`
+* `<título6>` : Menor tamanho
 
 # Exemplos
 
 ````
-<texto1> Cabeçalho 1 </texto1>
+<título1 Cabeçalho 1 </título1>
 <parágrafo> "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
 Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </parágrafo>
-<texto2> Cabeçalho 2 </texto2>
+<título2> Cabeçalho 2 </título2>
 ````
 
 # Atributos
@@ -24,4 +24,4 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliqu
 Todas as estruturas citadas acima possuem suporte aos atributos padrão do LMHT
 # Tradução para HTML
 
-`<texto1>` , `<texto2>`, `<texto3>`, `<texto4>`, `<texto5>` e `<texto6>` é traduzido em HTML para ``<h1>, <h2>, <h3>, <h4>, <h5>, <h6>``
+`<título1>` , `<título2>`, `<título3>`, `<título4>`, `<título5>` e `<título6>` é traduzido em HTML para ``<h1>, <h2>, <h3>, <h4>, <h5>, <h6>``
