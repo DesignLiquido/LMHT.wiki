@@ -5,7 +5,7 @@ Declara um campo pré-definido para a elaboração de um formulário, de modo co
 * [campo](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22campo%22)
 * [área-texto](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22%C3%A1rea-texto%22)
 * [botão](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22bot%C3%A3o%22)
-* `seleção`
+* [seleção](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22sele%C3%A7%C3%A3o%22)
 * `opção`
 * `campos`
 * [etiqueta](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22etiqueta%22)
