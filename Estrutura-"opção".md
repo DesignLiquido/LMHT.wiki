@@ -18,10 +18,10 @@ Declara um valor como opção dentro da estruturas `<lista-pesquisável>`, `<sel
 
 # Estruturas relacionadas
 
-* lista-pesquisável
-* [seleção](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22sele%C3%A7%C3%A3o%22)
-* [grupo-opções](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22grupo-op%C3%A7%C3%B5es%22)
-* [formulário](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22formul%C3%A1rio%22)
+* [lista-pesquisável](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22lista-pesquis%C3%A1vel%22), [lista-pesquisavel](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22lista-pesquis%C3%A1vel%22)
+* [seleção](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22sele%C3%A7%C3%A3o%22), [selecao](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22sele%C3%A7%C3%A3o%22), [seleçao](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22sele%C3%A7%C3%A3o%22)
+* [grupo-opções](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22grupo-op%C3%A7%C3%B5es%22), [grupo-opcoes](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22grupo-op%C3%A7%C3%B5es%22), [grupo-opçoes](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22grupo-op%C3%A7%C3%B5es%22)
+* [formulário](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22formul%C3%A1rio%22), [formulario](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22formul%C3%A1rio%22)
 
 # Tradução para HTML
 `<opção>` é traduzida em HTML para `<option>`
