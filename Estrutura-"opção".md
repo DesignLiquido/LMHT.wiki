@@ -20,7 +20,7 @@ Declara um valor como opção dentro da estruturas `<lista-pesquisável>`, `<sel
 
 * lista-pesquisável
 * [seleção](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22sele%C3%A7%C3%A3o%22)
-* grupo-opções
+* [grupo-opções](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22grupo-op%C3%A7%C3%B5es%22)
 * [formulário](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22formul%C3%A1rio%22)
 
 # Tradução para HTML
