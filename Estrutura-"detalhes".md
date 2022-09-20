@@ -1,0 +1,20 @@
+Renderiza um campo em que o usuário pode tanto minimizar quanto restaurar dentro da página. Seu conteúdo deverá ser focado em detalhes ou informações adicionais.
+
+# Exemplo 
+````
+<detalhes>
+  <sumario> Exemplo </sumario>
+  <paragrafo> Este é um texto de exemplo que será aberto quando o usuário interagir com a estrutura detalhes
+  </paragrafo
+</detalhes>
+````
+
+# Atributos
+* `abrir`: definirá se o conteúdo será mostrado ou não na interação do usuário com a estrutura. É definido como verdadeiro quando declarado.
+
+# Estruturas relacionadas
+* `parágrafo` ou `parágrafo`
+* `sumario` ou `sumário`
+
+# Tradução para HTML
+`<detalhes>` é traduzido em HTML como `<details>`
