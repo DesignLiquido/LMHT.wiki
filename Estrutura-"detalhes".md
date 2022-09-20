@@ -17,4 +17,4 @@ Renderiza um campo em que o usuário pode tanto minimizar quanto restaurar dentr
 * `sumario` ou `sumário`
 
 # Tradução para HTML
-`<detalhes>` é traduzido em HTML como `<details>`
+`<detalhes>` é traduzido em HTML como [`<details>`](https://dev.w3.org/html5/spec-LC/interactive-elements.html#the-details-element)
