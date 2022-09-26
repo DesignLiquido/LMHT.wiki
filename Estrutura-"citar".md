@@ -1,7 +1,7 @@
 Declara uma citação de um título de uma obra artística (Poema, Livro, Filme, Música, etc...) ou de alguma outra referência externa. Pode ser uma frase, um texto detalhado ou somente uma menção do nome da obra.
 
 # Exemplo 
-````
+````xml
 <parágrafo> De acordo com o filósofo Sócrates:
    <citar> Só sei que nada sei </citar>
 </parágrafo>
