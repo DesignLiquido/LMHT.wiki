@@ -4,7 +4,7 @@ Agrupa um conteúdo especifico dentro de uma tabela `<tabela>`, seguindo os mesm
 
 Além disso, deverá ser usado no seguinte contexto: inserida dentro da estrutura`<tabela>`, ao lado da estrutura `<grupo-colunas>` 
 # Exemplo
-````
+````xml
 <tabela>
   <corpo-tabela>
     <linha>
