@@ -21,7 +21,7 @@ Ela deverá ser inserida dentro da estrutura `<tabela>` e atrás das estruturas 
 * `<tabela>`
 * `<coluna>`
 * [`<envelope-texto>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22envelope-texto%22)
-* `<coluna>`
+* [`<coluna>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22coluna%22)
 * `<linha>`
 * [`<célula>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22c%C3%A9lula%22) ou [`<celula>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22c%C3%A9lula%22)
 
