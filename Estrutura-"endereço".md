@@ -16,7 +16,7 @@ Brasil
 
 ````
 # Atributos 
-Suporta todos os atributos globais e de evento
+Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) de LMHT
 
 # Estruturas relacionadas
 * [`<ligacao>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22liga%C3%A7%C3%A3o%22),[`<ligação>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22liga%C3%A7%C3%A3o%22);
