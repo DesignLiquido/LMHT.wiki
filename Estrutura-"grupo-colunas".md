@@ -1,8 +1,6 @@
-Especifica as propriedades para cada coluna que utiliza a estrutura `<grupo-colunas>`
-
 É normalmente utilizada para a a aplicação de estilos para colunas inteiras, ao invés de repetir os estilos para cada célula ou linha
 
-Caso a estrutura `<coluna>` armazena a estrutura `<grupo-colunas>`, e dentro da `<grupo-colunas>` armazena a estrutura `<tabela>`, então a estrutura `<coluna>` representa uma ou mais colunas no grupo de colunas representado pela estrutura `<grupo-colunas>`
+Caso a estrutura `<grupo-coluna>s` armazena nenhuma estrutura `<coluna>`, e dentro da `<grupo-colunas>` armazena a estrutura `<tabela>`, então a estrutura `<coluna>` representa uma ou mais colunas no grupo de colunas representado pela estrutura `<grupo-colunas>`
 
 No caso da inserção da estrutura `<envelope-texto>`, seu valor deverá ser acima de zero
 
@@ -22,15 +20,14 @@ No caso da inserção da estrutura `<envelope-texto>`, seu valor deverá ser aci
 ````
 # Estruturas relacionadas
 * `<tabela>`
-* `<grupo-colunas>`
-* `<envelope-texto>`
+* `<coluna>`
+* [`<envelope-texto>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22envelope-texto%22)
 * `<coluna>`
 * `<linha>`
 * [`<célula>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22c%C3%A9lula%22) ou [`<celula>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22c%C3%A9lula%22)
 
-# Atributo
+# Atributos
 * `span`: Especifica a quantidade de colunas inseridas
-* `estilo`: Declara (em CSS) as propriedades de estilização com base nas colunas a serem aplicadas
 
 # Tradução para HTML
 `<coluna>` é traduzida em HTML como [`<col>`](https://dev.w3.org/html5/spec-LC/tabular-data.html#the-col-element)
