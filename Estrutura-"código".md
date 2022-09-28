@@ -10,7 +10,7 @@ Declara e reconhece um campo específico do documento como uma linguagem de prog
 ````
 
 # **Atributos**
-Suporta todos os atributos globais do LMHT.
+Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) do LMHT.
 
 # **Tradução em HTML**
-`<código>` é traduzido como `<code>`
+`<código>` é traduzido como [`<code>`](https://dev.w3.org/html5/spec-LC/text-level-semantics.html#the-code-element)
