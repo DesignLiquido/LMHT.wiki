@@ -23,8 +23,8 @@ Agrupa todos os itens que estão acoplados desde a abertura (`<campos>`) até a 
 
 # Estruturas relacionadas
 
-* [etiqueta](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22etiqueta%22)
-* [campo](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22campo%22)
+* [`<etiqueta>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22etiqueta%22)
+* [`<campo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22campo%22)
 
 # Tradução em HTML
 `<campos>` é traduzido em HTML para `<fieldset>`
