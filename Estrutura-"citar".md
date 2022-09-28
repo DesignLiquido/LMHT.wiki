@@ -8,7 +8,7 @@ Declara uma citação de um título de uma obra artística (Poema, Livro, Filme,
 ````
 
 # Atributos 
-`<citar>` suporta todos os atributos globais e também suporta todos os atributos de evento
+`<citar>` suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) de LMHT
 
 # Tradução para HTML
 `<citar>` é traduzida em HTML como [`<cite>`](https://dev.w3.org/html5/spec-LC/text-level-semantics.html#the-cite-element)
