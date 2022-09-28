@@ -9,8 +9,7 @@
 ````
 
 # Atributos
-Suporta todos os atributos globais e de evento
-
+Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) de LMHT
 # Estruturas relacionadas
 * `<script>`
 * [`<estilo>`](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais)
