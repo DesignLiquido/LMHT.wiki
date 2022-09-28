@@ -17,9 +17,9 @@ Agrupa todos os itens que estão acoplados desde a abertura (`<campos>`) até a 
 
 # Atributos
 
-* desabilitado: Declara que os elementos agrupados dentro da estrutura estarão desabilitados
-* formulário: Especifica qual formulário a estrutura se relaciona
-* nome: Declara o nome da estrutura
+* `desabilitado`: Declara que os elementos agrupados dentro da estrutura estarão desabilitados
+* `formulário`: Especifica qual formulário a estrutura se relaciona
+* `nome`: Declara o nome da estrutura
 
 # Estruturas relacionadas
 
