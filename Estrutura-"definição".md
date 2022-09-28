@@ -4,45 +4,45 @@ A estrutura mais próxima deverá conter a definição do conteúdo inserido den
 Pode ser utilizada das seguintes maneiras:
 
 ```xml
-<parágrafo>
-    <definição>Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+<paragrafo>
+    <definicao>Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
 </parágrafo>
 ```
 
 Com o atributo "título" incluso
 
 ```xml
-<parágrafo>
-    <definição título="abacaxi">Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
-</parágrafo>
+<paragrafo>
+    <definicao título="abacaxi">Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+</paragrafo>
 ```
 
-Com a estrutura `<abreviação>` dentro da estrutura `<definição>`
+Com a estrutura `<abreviacao>` dentro da estrutura `<definicao>`
 
 ```xml
-<parágrafo> 
-    <definição> 
-        <abreviação título="abacaxi">Abacaxi </abreviação>
-    </definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
-</parágrafo>
+<paragrafo> 
+    <definicao> 
+        <abreviacao título="abacaxi">Abacaxi </abreviação>
+    </definicao> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+</paragrafo>
 ```
 
 Com um Id incluído dentro da própria estrutura. Desta maneira, deverá ser referida da seguinte maneira:
 
 ```xml
-<parágrafo> 
-    <definição id="fruta-def"> Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
-</parágrafo>
+<paragrafo> 
+    <definicao id="fruta-def"> Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+</paragrafo>
 
-<parágrafo> 
-    Aprenda mais sobre <ligação destino="#fruta-def"> agora
-</parágrafo>
+<paragrafo> 
+    Aprenda mais sobre <ligacao destino="#fruta-def"> agora
+</paragrafo>
 ```
 
 # Atributos
 
-Suporta todos os atributos globais do LMHT.
+Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) do LMHT.
 
 # Tradução para HTML
 
-`<definição>` é traduzida em HTML como `<dfn>`.
+`<definição>` é traduzida em HTML como [`<dfn>`](https://dev.w3.org/html5/spec-LC/text-level-semantics.html#the-dfn-element).
