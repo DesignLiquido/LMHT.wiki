@@ -1,6 +1,6 @@
 É normalmente utilizada para a a aplicação de estilos para colunas inteiras, ao invés de repetir os estilos para cada célula ou linha
 
-Caso a estrutura `<grupo-coluna>s` armazena nenhuma estrutura `<coluna>`, e dentro da `<grupo-colunas>` armazena a estrutura `<tabela>`, então a estrutura `<coluna>` representa uma ou mais colunas no grupo de colunas representado pela estrutura `<grupo-colunas>`
+Caso a estrutura `<grupo-colunas>` armazena nenhuma estrutura `<coluna>`, e dentro da `<grupo-colunas>` armazena a estrutura `<tabela>`, então a estrutura `<coluna>` representa uma ou mais colunas no grupo de colunas representado pela estrutura `<grupo-colunas>`
 
 No caso da inserção da estrutura `<envelope-texto>`, seu valor deverá ser acima de zero
 
