@@ -16,7 +16,7 @@ Além disso, deverá ser usado no seguinte contexto: inserida dentro da estrutur
 ````
 
 # Atributos
-Suporta todos os atributos globais e de eventos de LMHT
+Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) de LMHT
 
 # Estruturas relacionadas
 * `<tabela>`
