@@ -19,7 +19,6 @@ Ela deverá ser inserida dentro da estrutura `<tabela>` e atrás das estruturas 
 ````
 # Estruturas relacionadas
 * `<tabela>`
-* `<coluna>`
 * [`<envelope-texto>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22envelope-texto%22)
 * [`<coluna>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22coluna%22)
 * `<linha>`
