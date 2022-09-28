@@ -5,7 +5,7 @@ Caso a estrutura `<grupo-colunas>` armazena nenhuma estrutura `<coluna>`, dever�
 Ela deverá ser inserida dentro da estrutura `<tabela>` e atrás das estruturas `<corpo-tabela>` e `<linha>`
 # Exemplo
 
-````
+````xml
 <tabela>
   <grupo-colunas>
     <coluna span="2" estilo="background-color:blue">
