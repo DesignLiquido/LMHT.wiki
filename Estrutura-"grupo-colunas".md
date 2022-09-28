@@ -1,9 +1,8 @@
-É normalmente utilizada para a a aplicação de estilos para colunas inteiras, ao invés de repetir os estilos para cada célula ou linha
+Agrupa um ou mais colunas de uma tabela para a formatação
 
-Caso a estrutura `<grupo-colunas>` armazena nenhuma estrutura `<coluna>`, e dentro da `<grupo-colunas>` armazena a estrutura `<tabela>`, então a estrutura `<coluna>` representa uma ou mais colunas no grupo de colunas representado pela estrutura `<grupo-colunas>`
+Caso a estrutura `<grupo-colunas>` armazena nenhuma estrutura `<coluna>`, deverá ser armazenado uma estrutura `<envelope-texto>`, com o seu valor acima de zero
 
-No caso da inserção da estrutura `<envelope-texto>`, seu valor deverá ser acima de zero
-
+Ela deverá ser inserida dentro da estrutura `<tabela>` e atrás das estruturas `<corpo-tabela>` e `<linha>`
 # Exemplo
 
 ````
@@ -30,4 +29,4 @@ No caso da inserção da estrutura `<envelope-texto>`, seu valor deverá ser aci
 * `span`: Especifica a quantidade de colunas inseridas
 
 # Tradução para HTML
-`<coluna>` é traduzida em HTML como [`<col>`](https://dev.w3.org/html5/spec-LC/tabular-data.html#the-col-element)
+`<grupo-colunas>` é traduzida em HTML como [`<colgroup>`](https://dev.w3.org/html5/spec-LC/tabular-data.html#the-colgroup-element)
