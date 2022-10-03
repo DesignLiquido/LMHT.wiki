@@ -12,11 +12,11 @@ Conforme a ordem crescente, o valor do tamanho padrão da estrutura renderizado 
 
 # Exemplos
 
-````
-<título1 Cabeçalho 1 </título1>
-<parágrafo> "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </parágrafo>
-<título2> Cabeçalho 2 </título2>
+````xml
+<titulo1 Cabeçalho 1 </título1>
+    <paragrafo> "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </paragrafo>
+<titulo2> Cabeçalho 2 </título2>
 ````
 
 # Atributos
