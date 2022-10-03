@@ -24,4 +24,4 @@ Conforme a ordem crescente, o valor do tamanho padrão da estrutura renderizado 
 Todas as estruturas citadas acima possuem suporte aos atributos padrão do LMHT
 # Tradução para HTML
 
-`<título1>` , `<título2>`, `<título3>`, `<título4>`, `<título5>` e `<título6>` é traduzido em HTML para ``<h1>, <h2>, <h3>, <h4>, <h5>, <h6>``
+`<título1>` , `<título2>`, `<título3>`, `<título4>`, `<título5>` e `<título6>` é traduzido em HTML para [``<h1>, <h2>, <h3>, <h4>, <h5>, <h6>``](https://dev.w3.org/html5/spec-LC/sections.html#the-h1-h2-h3-h4-h5-and-h6-elements)
