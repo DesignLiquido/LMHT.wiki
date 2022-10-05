@@ -14,11 +14,11 @@ Por padrão, os links aparecerão da mesma forma a todos os navegadores da segui
 ````
 
 # Atributos
-* Download: especifica que o link dinâmico será baixado ao momento em que o usuário clicar na estrutura
-* href: especifica a URL da página que a estrutura redirecionará o usuário
-* mídia: especifica qual o tipo de mídia ou dispositivo o documento linkado será adaptado;
-* referrerpolicy: _em breve_
-* rel: especifica o relacionamento entre o documento atual e o documento linkado. Seus valores são:
+* `download`: especifica que o link dinâmico será baixado ao momento em que o usuário clicar na estrutura
+* `href`: especifica a URL da página que a estrutura redirecionará o usuário
+* `mídia`: especifica qual o tipo de mídia ou dispositivo o documento linkado será adaptado;
+* `referrerpolicy`: _em breve_
+* `rel`: especifica o relacionamento entre o documento atual e o documento linkado. Seus valores são:
   * alternado;
   * autor;
   * marcação;
@@ -32,8 +32,8 @@ Por padrão, os links aparecerão da mesma forma a todos os navegadores da segui
   * anterior;
   * pesquisa;
   * tag;
-* alvo: especifica de que forma o link será aberto;
-* tipo: especifica o tipo de mídia inserida dentro do link;
+* `alvo`: especifica de que forma o link será aberto;
+* `tipo`: especifica o tipo de mídia inserida dentro do link;
 
 # Tradução para HTML
 `<ligação>` é traduzido em HTML para `<a>`
