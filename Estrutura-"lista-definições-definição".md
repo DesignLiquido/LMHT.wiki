@@ -15,7 +15,7 @@ Pode ser utilizado para fazer um dicionário virtual ou uma enciclopédia dentro
 Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) de LMHT
 
 # Estruturas relacionadas
-* `<lista-definicoes>` ou `<lista-definiçoes>` ou `<lista-definições>`
+* [`<lista-definicoes>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22lista-defini%C3%A7%C3%B5es%22) ou [`<lista-definiçoes>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22lista-defini%C3%A7%C3%B5es%22) ou [`<lista-definições>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22lista-defini%C3%A7%C3%B5es%22)
 
 # Formas aceitas
 * `<lista-definicoes/definicao>`
