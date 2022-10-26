@@ -15,7 +15,7 @@ Por padrão, os links aparecerão da mesma forma a todos os navegadores da segui
 
 # Atributos
 * `download`: especifica que o link dinâmico será baixado ao momento em que o usuário clicar na estrutura
-* `href`: especifica a URL da página que a estrutura redirecionará o usuário
+* `destino`: especifica a URL da página que a estrutura redirecionará o usuário
 * `mídia`: especifica qual o tipo de mídia ou dispositivo o documento linkado será adaptado;
 * `referrerpolicy`: _em breve_
 * `rel`: especifica o relacionamento entre o documento atual e o documento linkado. Seus valores são:
