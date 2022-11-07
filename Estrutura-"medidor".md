@@ -21,7 +21,7 @@ Pode ser utilizada para vários ambientes ou estilos de página, devido a sua co
 * [`<etiqueta>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22etiqueta%22)
 * [`<corpo>`]()
 * [`<envelope-tabela>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22envelope-texto%22)
-* [`<parágrafo>`]() ou [`<paragrafo>`]()
+* [`<parágrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22), [`<paragrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22)
 
 # Tradução para HTML
 `<medidor>` é traduzida em HTML como [`<meter>`](https://dev.w3.org/html5/spec-LC/the-button-element.html#the-meter-element)
