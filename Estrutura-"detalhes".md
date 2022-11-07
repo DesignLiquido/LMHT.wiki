@@ -13,7 +13,7 @@ Renderiza um campo em que o usuário pode tanto minimizar quanto restaurar dentr
 * `abrir`: definirá se o conteúdo será mostrado ou não na interação do usuário com a estrutura. É definido como verdadeiro quando declarado.
 
 # Estruturas relacionadas
-* `<parágrafo>` ou `<parágrafo>`
+* [`<parágrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22), [`<parágrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22)
 * `<sumario>` ou `<sumário>`
 
 # Tradução para HTML
