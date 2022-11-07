@@ -13,7 +13,7 @@ Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/
 # Estruturas relacionadas
 * `<script>`
 * [`<estilo>`](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais)
-* `<paragrafo>`, `<parágrafo>`
+* [`<paragrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22), [`<parágrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22)
 
 # Tradução para HTML
 `<envelope-texto>` é traduzido em HTML como [`<span>`](https://dev.w3.org/html5/spec-LC/text-level-semantics.html#the-span-element)
