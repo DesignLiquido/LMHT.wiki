@@ -20,7 +20,7 @@ Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/
 
 # Estruturas relacionadas
 * [`<ligacao>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22liga%C3%A7%C3%A3o%22),[`<ligação>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22liga%C3%A7%C3%A3o%22);
-* `<paragrafo>`,`<parágrafo>`;
+* [`<paragrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22),[`<parágrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22);
 * `<quebra-linha>`;
 
 # Tradução para HTML
