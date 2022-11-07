@@ -14,7 +14,7 @@ Ao utilizar essa estrutura, é opcional a inserção da estrutura `<inserido>` p
 * `data`: Especifica a data e o horário no qual o texto foi removido/alterado
 
 # Estruturas relacionadas
-* `<paragrafo>`,`<parágrafo>`
+* [`<paragrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22),[`<parágrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22)
 * [`<inserido>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22inserido%22)
 * `<item-lista>`
 
