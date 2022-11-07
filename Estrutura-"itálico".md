@@ -14,7 +14,7 @@ Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/
 * `<itálico>`
 
 # Estruturas relacionadas
-* `<parágrafo>` ou `<paragrafo>`
+* [`<parágrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22), [`<paragrafo>`](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22paragrafo%22)
 * `<corpo>`
 
 # Tradução para HTML
