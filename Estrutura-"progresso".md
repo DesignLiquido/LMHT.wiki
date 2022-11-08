@@ -5,7 +5,7 @@ Lembre-se sempre de adicionar a estrutura `<etiqueta>` para mais práticas de ac
 # Exemplos
 ````xml
 <etiqueta para="status"> Status de download: </etiqueta>
-<progresso id="status" valor="50" maximo="100%"> 50% </progresso>
+<progresso id="status" valor="50" maximo="100"> 50% </progresso>
 ````
 # Atributos
 * `maximo`: Especifica quanto que a tarefa requer como total pra ser concluída. O valor padrão é 1
