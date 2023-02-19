@@ -3,41 +3,43 @@ A estrutura mais próxima deverá conter a definição do conteúdo inserido den
 
 Pode ser utilizada das seguintes maneiras:
 
-```xml
-<paragrafo>
-    <definicao>Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
-</parágrafo>
-```
+1. Sem atributos
 
-Com o atributo "título" incluso
+    ```xml
+    <paragrafo>
+        <definicao>Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+    </parágrafo>
+    ```
 
-```xml
-<paragrafo>
-    <definicao título="abacaxi">Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
-</paragrafo>
-```
+2. Com o atributo `título` incluso
 
-Com a estrutura `<abreviacao>` dentro da estrutura `<definicao>`
+    ```xml
+    <paragrafo>
+        <definicao título="abacaxi">Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+    </paragrafo>
+    ```
 
-```xml
-<paragrafo> 
-    <definicao> 
-        <abreviacao título="abacaxi">Abacaxi </abreviação>
-    </definicao> é uma fruta cujo nome começa com a letra A e tem a cor amarela
-</paragrafo>
-```
+3. Com a estrutura `<abreviacao>` dentro da estrutura `<definicao>`
 
-Com um Id incluído dentro da própria estrutura. Desta maneira, deverá ser referida da seguinte maneira:
+    ```xml
+    <paragrafo> 
+        <definicao> 
+            <abreviacao título="abacaxi">Abacaxi </abreviação>
+        </definicao> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+    </paragrafo>
+    ```
 
-```xml
-<paragrafo> 
-    <definicao id="fruta-def"> Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
-</paragrafo>
+4. Com um Id incluído dentro da própria estrutura. Desta maneira, deverá ser referida da seguinte maneira:
 
-<paragrafo> 
-    Aprenda mais sobre <ligacao destino="#fruta-def"> agora
-</paragrafo>
-```
+    ```xml
+    <paragrafo> 
+        <definicao id="fruta-def"> Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+    </paragrafo>
+
+    <paragrafo> 
+        Aprenda mais sobre <ligacao destino="#fruta-def"> agora
+    </paragrafo>
+    ```
 
 # Atributos
 
