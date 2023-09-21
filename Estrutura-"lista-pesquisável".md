@@ -15,7 +15,7 @@ O atributo `id` deverá ser o mesmo valor do atributo `lista` da estrutura `<ent
   <opcao valor="Firefox">
   <opcao valor="Safari">
   <opcao valor="Opera">
-</lista-pesquisáv>
+</lista-pesquisável>
 ```
 
 # Atributos
