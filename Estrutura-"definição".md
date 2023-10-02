@@ -45,6 +45,10 @@ Pode ser utilizada das seguintes maneiras:
 
 Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) do LMHT.
 
+# Formas aceitas
+* `<definicao>`
+* `<definição>`
+
 # Tradução para HTML
 
 `<definição>` é traduzida em HTML como [`<dfn>`](https://dev.w3.org/html5/spec-LC/text-level-semantics.html#the-dfn-element).
