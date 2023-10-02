@@ -7,7 +7,7 @@ Pode ser utilizada das seguintes maneiras:
 
     ```xml
     <paragrafo>
-        <definicao>Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+        <definicao>Abacaxi</definicao> é uma fruta cujo nome começa com a letra A e tem a cor amarela
     </parágrafo>
     ```
 
@@ -15,7 +15,7 @@ Pode ser utilizada das seguintes maneiras:
 
     ```xml
     <paragrafo>
-        <definicao título="abacaxi">Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+        <definição título="abacaxi">Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
     </paragrafo>
     ```
 
@@ -33,7 +33,7 @@ Pode ser utilizada das seguintes maneiras:
 
     ```xml
     <paragrafo> 
-        <definicao id="fruta-def"> Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
+        <definição id="fruta-def"> Abacaxi</definição> é uma fruta cujo nome começa com a letra A e tem a cor amarela
     </paragrafo>
 
     <paragrafo> 
