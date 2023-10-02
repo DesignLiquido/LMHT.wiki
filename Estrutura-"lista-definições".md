@@ -16,7 +16,6 @@ Listas descritivas podem conter termos e definições, tópicos e valores, pergu
 
 # Formas aceitas
 * `<lista-definições>`
-* `<lista-definiçoes>`
 * `<lista-definicoes>`
 
 # Atributos
