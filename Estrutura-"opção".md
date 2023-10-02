@@ -16,6 +16,10 @@ Declara um valor como opção dentro da estruturas `<lista-pesquisável>`, `<sel
 * selecionado: Especifica que a opção estará automaticamente selecionada quando a página carregar
 * valor: Especifica o valor que será enviado para o servidor
 
+# Formas aceitas
+* `<opcao>`
+* `<opção>`
+
 # Estruturas relacionadas
 
 * [lista-pesquisável](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22lista-pesquis%C3%A1vel%22), [lista-pesquisavel](https://github.com/DesignLiquido/LMHT/wiki/Estrutura-%22lista-pesquis%C3%A1vel%22)
