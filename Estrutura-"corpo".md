@@ -17,8 +17,6 @@ A estrutura `<corpo>` representa o conteúdo de um documento LMHT. É permitido 
 
 # Atributos
 
-Suporta todos os [atributos globais](https://github.com/DesignLiquido/LMHT/wiki/Atributos-Globais) do HTML.
-
 # Tradução para HTML
 
 `<corpo>` é traduzido em HTML como [`<body>`](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/body).
