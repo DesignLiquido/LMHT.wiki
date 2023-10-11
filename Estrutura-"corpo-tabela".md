@@ -1,4 +1,4 @@
-Agrupa um conteúdo especifico dentro de uma tabela `<tabela>`, seguindo os mesmos modelos da estrutura padrão `<lmht>`, assim sendo utilizado de princípío similar a estrutura `<corpo>`, porém aplicado a estrutura `<tabela>` e não em `<lmht>`.
+Agrupa um conteúdo especifico dentro de uma tabela `<tabela>`, seguindo os mesmos modelos da estrutura padrão `<lmht>`, assim sendo utilizado de princípío similar a estrutura `<corpo>`, porém aplicado à estrutura `<tabela>` e não à `<lmht>`.
 
 É importante a estrutura `<corpo-tabela>` armazenar uma ou mais estruturas `<linha>`.
 
