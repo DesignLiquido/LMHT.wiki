@@ -6,7 +6,7 @@ Ela é a mais essencial quando se trata de um formulário, pois é através dela
 
 ```xml
 <título1>Insira uma data:</título1>
-<campo tipo="date" />
+<campo tipo="data" />
 ```
 
 # Atributos
