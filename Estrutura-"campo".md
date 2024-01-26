@@ -33,28 +33,28 @@ Ela é a mais essencial quando se trata de um formulário, pois é através dela
 # Tipos
 
 ```xml
-<campo tipo="button" />
-<campo tipo="checkbox" />
-<campo tipo="color" />
-<campo tipo="date" />
-<campo tipo="datetime-local" />
-<campo tipo="email" />
-<campo tipo="file" />
-<campo tipo="hidden" />
-<campo tipo="image" />
-<campo tipo="month" />
-<campo tipo="number" />
-<campo tipo="password" />
-<campo tipo="radio" />
-<campo tipo="range" />
-<campo tipo="reset" />
-<campo tipo="search" />
-<campo tipo="submit" />
-<campo tipo="tel" />
-<campo tipo="text" /> (valor padrão)
-<campo tipo="time" />
+<campo tipo="botão" />
+<campo tipo="caixa-checagem" />
+<campo tipo="cor" />
+<campo tipo="data" />
+<campo tipo="data-hora" />
+<campo tipo="e-mail" />
+<campo tipo="arquivo" />
+<campo tipo="escondido" />
+<campo tipo="imagem" />
+<campo tipo="mês" />
+<campo tipo="número" />
+<campo tipo="senha" />
+<campo tipo="rádio" />
+<campo tipo="intervalo" />
+<campo tipo="reiniciar" />
+<campo tipo="pesquisar" />
+<campo tipo="enviar" />
+<campo tipo="telefone" />
+<campo tipo="texto" /> (valor padrão)
+<campo tipo="hora" />
 <campo tipo="url" />
-<campo tipo="week" />
+<campo tipo="semana" />
 ```
 
 # Tradução para HTML
